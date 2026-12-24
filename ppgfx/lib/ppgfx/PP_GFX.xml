@@ -1,0 +1,845 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2026-12-24 07:17 PM
+5.0.273.1028425 (1028425)
+2d5c0f8 (20 Mei 2026 04.16.19)
+-->
+<scene title="PP GFX" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="2015" fps="60" modifiedTime="1798114634945" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <shape id="202437389" label="! Background " startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <scale value="5.400000,5.400000" />
+    </transform>
+    <fillColor value="#ffd4c1a1" />
+    <gradient type="linear" startColor="#ff66ff66" endColor="#ff009a73" start="0.526926,-0.373130" end="0.475864,0.944441" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <embedScene id="202437440" label="! Background " startTime="0" endTime="2015" fillType="intrinsic" outTime="2015" mediaFillMode="fill">
+    <transform>
+      <location value="716.897217,587.787964,0.000000" />
+      <opacity value="0.318359" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.gradientoverlay2" locallyApplied="false">
+      <property name="color1" type="color" value="#ff1ed91e" />
+      <property name="color2" type="color" value="#ff00ffc1" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="scale" type="float" value="1.000000" />
+      <property name="alpha" type="float" value="0.750000" />
+      <property name="gradType" type="int" value="0" />
+      <property name="blendMode" type="int" value="0" />
+    </effect>
+    <scene title="" width="3705" height="2488" exportWidth="3705" exportHeight="2488" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437438" label="1558666521408.png" startTime="0" endTime="2015" fillType="media" fillImage="am:16F0A378A1E6E0BF4C4E13B1A0A0FF2A3EEB3DB5.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="2634.457520,1885.827881,0.000000" />
+          <scale value="1.984259,1.984259" />
+        </transform>
+        <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+          <property name="start" type="float" value="0.000000" />
+          <property name="end" type="float" value="0.543000" />
+          <property name="angle" type="float" value="28.000000" />
+          <property name="feather" type="float" value="0.000000" />
+        </effect>
+        <property name="size" type="vec2" value="540.000000,303.500000" />
+      </shape>
+      <shape id="202437439" label="1558666521408.png Copy" startTime="0" endTime="2015" fillType="media" fillImage="am:16F0A378A1E6E0BF4C4E13B1A0A0FF2A3EEB3DB5.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="960.790771,540.000000,0.000000" />
+          <scale value="-1.779242,-1.779242" />
+        </transform>
+        <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+          <property name="start" type="float" value="0.000000" />
+          <property name="end" type="float" value="0.543000" />
+          <property name="angle" type="float" value="28.000000" />
+          <property name="feather" type="float" value="0.000000" />
+        </effect>
+        <property name="size" type="vec2" value="540.000000,303.500000" />
+      </shape>
+      <shape id="202437441" label="B R U S H 24.png" startTime="0" endTime="2015" fillType="media" fillImage="am:6040114D4A2C77D0D8935833D4E118B5ADE4B80B.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="2147.833252,1291.566040,0.000000" />
+          <scale value="0.179217,0.179217" />
+        </transform>
+        <property name="size" type="vec2" value="1852.500000,1042.000000" />
+      </shape>
+      <shape id="202437443" label="B R U S H 24.png Copy 2" startTime="0" endTime="2015" fillType="media" fillImage="am:6040114D4A2C77D0D8935833D4E118B5ADE4B80B.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="2414.563721,694.637817,0.000000" />
+          <scale value="0.270687,0.270687" />
+        </transform>
+        <property name="size" type="vec2" value="1852.500000,1042.000000" />
+      </shape>
+      <shape id="202437442" label="B R U S H 24.png Copy" startTime="0" endTime="2015" fillType="media" fillImage="am:6040114D4A2C77D0D8935833D4E118B5ADE4B80B.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="1201.000000,1188.649536,0.000000" />
+          <scale value="0.179217,0.179217" />
+        </transform>
+        <property name="size" type="vec2" value="1852.500000,1042.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="202437444" label="! Dekorasi" startTime="0" endTime="2015" fillType="color" mediaFillMode="fill">
+    <transform>
+      <location value="529.500000,583.354370,0.000000" />
+      <opacity value="0.898438" />
+    </transform>
+    <fillColor value="#ff28ff7f" />
+    <scene title="" width="1363" height="1236" exportWidth="1363" exportHeight="1236" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437437" label="1491624594111.png" startTime="0" endTime="2015" fillType="media" fillImage="am:354BDA4B4301166723CF6E027A9BAA17130196B1.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="681.914673,618.427612,0.000000" />
+          <scale value="1.106482,1.106482" />
+          <rotation value="-144.878052" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,303.500000" />
+      </shape>
+      <shape id="202437434" label="B R U S H 88.png" startTime="0" endTime="2015" fillType="media" fillImage="am:EA55C48BD64F9670351CCE2A8F7C2F7F240ECDD4.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="270.654449,974.573242,0.000000" />
+          <scale value="0.353704,0.353704" />
+          <rotation value="-10.975616" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,303.500000" />
+      </shape>
+      <shape id="202437435" label="B R U S H 88.png Copy" startTime="0" endTime="2015" fillType="media" fillImage="am:EA55C48BD64F9670351CCE2A8F7C2F7F240ECDD4.png" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="1101.154419,202.073242,0.000000" />
+          <scale value="0.259259,0.259259" />
+          <rotation value="13.170732" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,303.500000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <shape id="202437446" label="! Overlay " startTime="0" endTime="2015" fillType="media" blending="linear-dodge" fillImage="am:1204EB59800CDECF06BADE8B64F4CF35B2CC4ED5.jpg" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <scale value="1.779242,1.779242" />
+    </transform>
+    <property name="size" type="vec2" value="540.000000,303.500000" />
+  </shape>
+  <shape id="202404568" label="? Character" startTime="0" endTime="2015" fillType="media" fillImage="am:7975E4BC0E71810CC050C3E027B43C5915D05BE4.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,470.000000,0.000000" />
+      <scale value="0.725926,0.725926" />
+    </transform>
+    <border direction="outside" id="1">
+      <size value="25.000000" />
+    </border>
+    <property name="size" type="vec2" value="540.000000,540.000000" />
+  </shape>
+  <embedScene id="202437420" label="! TIDAK UNTUK DI UBAH" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location value="551.319275,518.510498,0.000000" />
+      <pivot value="0.000000,212.421143" />
+      <scale value="0.867421,0.867421" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <border direction="outside" id="1">
+      <size value="23.000000" />
+    </border>
+    <scene title="" width="1478" height="1080" exportWidth="1478" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <embedScene id="202437415" label="Group and Mask 1" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="414.978882,748.560303,0.000000" />
+          <scale value="0.742593,0.742593" />
+          <rotation value="-8.780487" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">M</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437416" label="Group and Mask 1 Copy" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="605.724792,761.560303,0.000000" />
+          <scale value="0.712963,0.712963" />
+          <rotation value="2.195122" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">E</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437417" label="Group and Mask 1 Copy 2" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="738.299500,733.777649,0.000000" />
+          <scale value="0.712963,0.712963" />
+          <rotation value="-6.585358" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">L</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437418" label="Group and Mask 1 Copy 3" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="885.198120,770.047241,0.000000" />
+          <scale value="0.688889,0.688889" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">o</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437419" label="Group and Mask 1 Copy 4" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="1055.108398,752.421143,0.000000" />
+          <scale value="0.758333,0.758333" />
+          <rotation value="8.780487" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">n</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+    </scene>
+  </embedScene>
+  <embedScene id="202437433" label="! TEXT DASAR ( Ubah )" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location value="551.319275,518.510498,0.000000" />
+      <pivot value="0.000000,212.421143" />
+      <scale value="0.867421,0.867421" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1478" height="1080" exportWidth="1478" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <embedScene id="202437415" label="Group and Mask 1" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="414.978882,748.560303,0.000000" />
+          <scale value="0.742593,0.742593" />
+          <rotation value="-8.780487" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">M</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437416" label="Group and Mask 1 Copy" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="605.724792,761.560303,0.000000" />
+          <scale value="0.712963,0.712963" />
+          <rotation value="2.195122" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">E</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437417" label="Group and Mask 1 Copy 2" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="738.299500,733.777649,0.000000" />
+          <scale value="0.712963,0.712963" />
+          <rotation value="-6.585358" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">L</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437418" label="Group and Mask 1 Copy 3" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="885.198120,770.047241,0.000000" />
+          <scale value="0.688889,0.688889" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">o</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437419" label="Group and Mask 1 Copy 4" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="1055.108398,752.421143,0.000000" />
+          <scale value="0.758333,0.758333" />
+          <rotation value="8.780487" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">n</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+    </scene>
+  </embedScene>
+  <embedScene id="202437432" label="? DEKORASI TEKS ( Opsional )" startTime="0" endTime="2015" fillType="intrinsic" outTime="2015" mediaFillMode="fill">
+    <transform>
+      <location value="551.319275,518.510498,0.000000" />
+      <pivot value="0.000000,212.421143" />
+      <scale value="0.867421,0.867421" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1478" height="1080" exportWidth="1478" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <embedScene id="202437415" label="Group and Mask 1" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="414.978882,748.560303,0.000000" />
+          <scale value="0.742593,0.742593" />
+          <rotation value="-8.780487" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.effects.satvib" locallyApplied="false">
+          <property name="saturation" type="float" value="0.575000" />
+          <property name="vib" type="float" value="2.000000" />
+        </effect>
+        <property name="A" type="string">M</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437416" label="Group and Mask 1 Copy" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="605.724792,761.560303,0.000000" />
+          <scale value="0.712963,0.712963" />
+          <rotation value="2.195122" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.effects.satvib" locallyApplied="false">
+          <property name="saturation" type="float" value="-1.000000" />
+          <property name="vib" type="float" value="1.000000" />
+        </effect>
+        <property name="A" type="string">E</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437417" label="Group and Mask 1 Copy 2" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="738.299500,733.777649,0.000000" />
+          <scale value="0.712963,0.712963" />
+          <rotation value="-6.585358" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.gradientoverlay2" locallyApplied="false">
+          <property name="color1" type="color" value="#ff1ed91e" />
+          <property name="color2" type="color" value="#ff00ffc1" />
+          <property name="angle" type="float" value="0.000000" />
+          <property name="scale" type="float" value="1.000000" />
+          <property name="alpha" type="float" value="0.722000" />
+          <property name="gradType" type="int" value="0" />
+          <property name="blendMode" type="int" value="0" />
+        </effect>
+        <property name="A" type="string">L</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437418" label="Group and Mask 1 Copy 3" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="885.198120,770.047241,0.000000" />
+          <scale value="0.688889,0.688889" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="A" type="string">o</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+      <embedScene id="202437419" label="Group and Mask 1 Copy 4" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+        <transform>
+          <location value="1055.108398,752.421143,0.000000" />
+          <scale value="0.758333,0.758333" />
+          <rotation value="8.780487" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.effects.rgbsep" locallyApplied="false">
+          <property name="strength" type="float" value="0.080000" />
+          <property name="angle" type="float" value="0.000000" />
+          <property name="centerChannel" type="int" value="1" />
+          <property name="mode" type="int" value="2" />
+        </effect>
+        <effect id="com.alightcreative.effects.satvib" locallyApplied="false">
+          <property name="saturation" type="float" value="-0.360000" />
+          <property name="vib" type="float" value="2.000000" />
+        </effect>
+        <property name="A" type="string">n</property>
+        <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="14.201355,0.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+          <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+            <transform>
+              <location value="540.212036,540.000000,0.000000" />
+              <scale value="1.253052,1.253052" />
+            </transform>
+            <fillColor value="#ff1ed91e" />
+            <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+            <content>A</content>
+          </text>
+        </scene>
+      </embedScene>
+    </scene>
+  </embedScene>
+  <embedScene id="202437426" label="! HIGHLIGHT TEKS ( Wajib ubah )" startTime="0" endTime="2015" fillType="intrinsic" outTime="2015" mediaFillMode="fill">
+    <transform>
+      <location value="551.319275,518.510498,0.000000" />
+      <pivot value="0.000000,212.421143" />
+      <scale value="0.867421,0.867421" />
+      <opacity value="0.400391" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1478" height="1080" exportWidth="1478" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437427" label="Rectangle 2" startTime="0" endTime="2015" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="871.565247,674.868896,0.000000" />
+          <rotation value="27.439026" />
+        </transform>
+        <property name="size" type="vec2" value="59.000000,404.000000" />
+      </shape>
+      <shape id="202437428" label="Rectangle 2 Copy" startTime="0" endTime="2015" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="606.425171,653.387939,0.000000" />
+          <rotation value="27.439026" />
+        </transform>
+        <property name="size" type="vec2" value="33.000000,404.000000" />
+      </shape>
+      <shape id="202437429" label="Rectangle 2 Copy 2" startTime="0" endTime="2015" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="1209.510254,692.997070,0.000000" />
+          <rotation value="27.439026" />
+        </transform>
+        <property name="size" type="vec2" value="24.000000,404.000000" />
+      </shape>
+      <shape id="202437431" label="Rectangle 2 Copy 4" startTime="0" endTime="2015" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="1003.510254,675.368896,0.000000" />
+          <rotation value="27.439026" />
+        </transform>
+        <property name="size" type="vec2" value="24.000000,404.000000" />
+      </shape>
+      <shape id="202437430" label="Rectangle 2 Copy 3" startTime="0" endTime="2015" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="394.510193,650.740723,0.000000" />
+          <rotation value="27.439026" />
+        </transform>
+        <property name="size" type="vec2" value="59.000000,404.000000" />
+      </shape>
+      <embedScene id="202437421" label="Group 1 Copy" startTime="0" endTime="2015" fillType="intrinsic" blending="mask" outTime="2015" mediaFillMode="fill">
+        <transform>
+          <location value="739.000000,540.000000,0.000000" />
+          <pivot value="0.000000,212.421143" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <scene title="" width="1478" height="1080" exportWidth="1478" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+          <embedScene id="202437415" label="Group and Mask 1" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+            <transform>
+              <location value="414.978882,748.560303,0.000000" />
+              <scale value="0.742593,0.742593" />
+              <rotation value="-8.780487" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <property name="A" type="string">M</property>
+            <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+              <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="14.201355,0.000000,0.000000" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+              <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="540.212036,540.000000,0.000000" />
+                  <scale value="1.253052,1.253052" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+            </scene>
+          </embedScene>
+          <embedScene id="202437416" label="Group and Mask 1 Copy" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+            <transform>
+              <location value="605.724792,761.560303,0.000000" />
+              <scale value="0.712963,0.712963" />
+              <rotation value="2.195122" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <property name="A" type="string">E</property>
+            <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+              <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="14.201355,0.000000,0.000000" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+              <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="540.212036,540.000000,0.000000" />
+                  <scale value="1.253052,1.253052" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+            </scene>
+          </embedScene>
+          <embedScene id="202437417" label="Group and Mask 1 Copy 2" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill">
+            <transform>
+              <location value="738.299500,733.777649,0.000000" />
+              <scale value="0.712963,0.712963" />
+              <rotation value="-6.585358" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <property name="A" type="string">L</property>
+            <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+              <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="14.201355,0.000000,0.000000" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+              <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="540.212036,540.000000,0.000000" />
+                  <scale value="1.253052,1.253052" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+            </scene>
+          </embedScene>
+          <embedScene id="202437418" label="Group and Mask 1 Copy 3" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill">
+            <transform>
+              <location value="885.198120,770.047241,0.000000" />
+              <scale value="0.688889,0.688889" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <property name="A" type="string">o</property>
+            <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+              <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="14.201355,0.000000,0.000000" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+              <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="540.212036,540.000000,0.000000" />
+                  <scale value="1.253052,1.253052" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+            </scene>
+          </embedScene>
+          <embedScene id="202437419" label="Group and Mask 1 Copy 4" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill" link="430c59a3-6b1d-4c78-bb6c-9269f05d2f6b">
+            <transform>
+              <location value="1055.108398,752.421143,0.000000" />
+              <scale value="0.758333,0.758333" />
+              <rotation value="8.780487" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <property name="A" type="string">n</property>
+            <scene title="Group and Mask 1" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="1782997794912" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+              <text id="202437410" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" parent="202437411" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="14.201355,0.000000,0.000000" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff1e7002" endColor="#ff009b2b" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+              <text id="202437411" label="A Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" size="96.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="901" align="center">
+                <transform>
+                  <location value="540.212036,540.000000,0.000000" />
+                  <scale value="1.253052,1.253052" />
+                </transform>
+                <fillColor value="#ff1ed91e" />
+                <gradient type="linear" startColor="#ff36cc03" endColor="#ff7effa2" start="0.324778,-0.070948" end="0.715472,0.680859" />
+                <content>A</content>
+              </text>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+    </scene>
+  </embedScene>
+  <shape id="202437436" label="? Pop up" startTime="0" endTime="2015" fillType="media" fillImage="am:D73CC5AA68E60FAC7C35A612D14BCCED350C216C.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="224.903625,395.699860,0.000000" />
+      <scale value="0.123952,0.123952" />
+      <rotation value="-15.365845" />
+    </transform>
+    <property name="size" type="vec2" value="522.500000,540.000000" />
+  </shape>
+  <shape id="202437445" label="! Overlay ( Wajib )" startTime="0" endTime="2015" fillType="media" blending="linear-dodge" fillImage="am:FC99E3ED3B743A3AF654AAA8D1862DC2DEBC0BD9.jpg" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <opacity value="0.886719" />
+    </transform>
+    <property name="size" type="vec2" value="540.000000,540.000000" />
+  </shape>
+  <embedScene id="202437451" label="? Vignette ( Opsional )" startTime="0" endTime="2015" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <opacity value="0.427734" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1116" height="1116" exportWidth="1116" exportHeight="1116" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437449" label="Rectangle 1" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="558.000000,558.000000,0.000000" />
+          <scale value="5.580000,5.580000" />
+        </transform>
+        <fillColor value="#ffe4a6de" />
+        <gradient type="linear" startColor="#ff000000" endColor="#00ffffff" start="0.544790,-0.277609" end="0.516178,0.530190" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="202437450" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="gradient" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="558.000000,558.000000,0.000000" />
+          <scale value="5.580000,-5.580000" />
+        </transform>
+        <fillColor value="#ffe4a6de" />
+        <gradient type="linear" startColor="#ff000000" endColor="#00ffffff" start="0.567640,-0.076644" end="0.566663,0.231979" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+</scene>
