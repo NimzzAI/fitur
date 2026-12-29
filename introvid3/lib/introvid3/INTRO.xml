@@ -1,0 +1,2278 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2026-12-28 06:57 PM
+5.0.273.1028425 (1028425)
+2d5c0f8 (20 Mei 2026 04.16.19)
+-->
+<scene title="introvid3" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="5832" fps="60" modifiedTime="1798459028796" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <embedScene id="202437377" label="Group 1 Copy" startTime="1616" endTime="3181" fillType="intrinsic" outTime="1565" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.000000" v="-308.407043,401.500000,0.000000" />
+        <kf t="1.000000" v="1643.953735,36.000000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <pivot value="0.000000,73.451111" />
+      <scale value="0.311111,0.311111" />
+      <rotation>
+        <kf t="1.000000" v="39.512196" />
+        <kf t="0.000000" v="-40.609741" />
+      </rotation>
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1845" height="1080" exportWidth="1845" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1749" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437374" label="Shape 1" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+          <opacity>
+            <kf t="0.853059" v="1.000000" />
+            <kf t="0.995998" v="0.000000" />
+            <kf t="0.147513" v="1.000000" />
+            <kf t="0.004574" v="0.000000" />
+          </opacity>
+        </transform>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="0.975000" />
+        </effect>
+        <path d="M 124.0507 115.27309C 75.144135 164.612, 19.315327 551.63385, 9.815361 619.181C 0.3153944 551.63385, -66.26222 171.99379, -115.16878 122.65488C -164.07533 73.315956, -585.6515 23.870228, -655.2768 10.095276C -585.6515 -3.679675, -156.9191 -71.694664, -108.01254 -121.033585C -59.105984 -170.37251, 3.49648 -487.84076, 12.996447 -555.38794C 22.496414 -487.84076, 70.15933 -164.90445, 119.06589 -115.56552C 167.97244 -66.2266, 485.78265 -13.774951, 555.40796 0.0C 485.78265 13.774951, 172.95724 65.934166, 124.0507 115.27309Z" />
+      </shape>
+      <shape id="202437375" label="Shape 1 Copy" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+        </transform>
+        <path d="M 87.60979 94.67082C 38.703228 144.00974, 9.499967 202.4528, 0.0 270.0C -9.499967 202.4528, -38.703228 144.00974, -87.60979 94.67082C -136.51634 45.3319, -195.78227 13.774951, -265.4076 0.0C -195.78227 -13.774951, -136.51634 -45.3319, -87.60979 -94.67082C -38.703228 -144.00975, -9.499967 -202.4528, 0.0 -270.0C 9.499967 -202.4528, 38.703228 -144.00975, 87.60979 -94.67082C 136.51634 -45.3319, 195.78227 -13.774951, 265.4076 0.0C 195.78227 13.774951, 136.51634 45.3319, 87.60979 94.67082Z" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="202437383" label="Group 1 Copy 6" startTime="3500" endTime="5065" fillType="intrinsic" outTime="1565" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.000000" v="-308.407043,401.500000,0.000000" />
+        <kf t="1.000000" v="1643.953735,36.000000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <pivot value="0.000000,73.451111" />
+      <scale value="0.311111,0.311111" />
+      <rotation>
+        <kf t="1.000000" v="39.512196" />
+        <kf t="0.000000" v="-40.609741" />
+      </rotation>
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1845" height="1080" exportWidth="1845" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1749" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437374" label="Shape 1" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+          <opacity>
+            <kf t="0.853059" v="1.000000" />
+            <kf t="0.995998" v="0.000000" />
+            <kf t="0.147513" v="1.000000" />
+            <kf t="0.004574" v="0.000000" />
+          </opacity>
+        </transform>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="0.975000" />
+        </effect>
+        <path d="M 124.0507 115.27309C 75.144135 164.612, 19.315327 551.63385, 9.815361 619.181C 0.3153944 551.63385, -66.26222 171.99379, -115.16878 122.65488C -164.07533 73.315956, -585.6515 23.870228, -655.2768 10.095276C -585.6515 -3.679675, -156.9191 -71.694664, -108.01254 -121.033585C -59.105984 -170.37251, 3.49648 -487.84076, 12.996447 -555.38794C 22.496414 -487.84076, 70.15933 -164.90445, 119.06589 -115.56552C 167.97244 -66.2266, 485.78265 -13.774951, 555.40796 0.0C 485.78265 13.774951, 172.95724 65.934166, 124.0507 115.27309Z" />
+      </shape>
+      <shape id="202437375" label="Shape 1 Copy" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+        </transform>
+        <path d="M 87.60979 94.67082C 38.703228 144.00974, 9.499967 202.4528, 0.0 270.0C -9.499967 202.4528, -38.703228 144.00974, -87.60979 94.67082C -136.51634 45.3319, -195.78227 13.774951, -265.4076 0.0C -195.78227 -13.774951, -136.51634 -45.3319, -87.60979 -94.67082C -38.703228 -144.00975, -9.499967 -202.4528, 0.0 -270.0C 9.499967 -202.4528, 38.703228 -144.00975, 87.60979 -94.67082C 136.51634 -45.3319, 195.78227 -13.774951, 265.4076 0.0C 195.78227 13.774951, 136.51634 45.3319, 87.60979 94.67082Z" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="202437384" label="Group 1 Copy 7" startTime="3833" endTime="5398" fillType="intrinsic" outTime="1565" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.000000" v="-225.907043,865.000000,0.000000" />
+        <kf t="1.000000" v="1726.453613,499.500000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <pivot value="0.000000,73.451111" />
+      <scale value="0.791827,0.791827" />
+      <rotation>
+        <kf t="1.000000" v="39.512196" />
+        <kf t="0.000000" v="-40.609741" />
+      </rotation>
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1845" height="1080" exportWidth="1845" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1749" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437374" label="Shape 1" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+          <opacity>
+            <kf t="0.853059" v="1.000000" />
+            <kf t="0.995998" v="0.000000" />
+            <kf t="0.147513" v="1.000000" />
+            <kf t="0.004574" v="0.000000" />
+          </opacity>
+        </transform>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="0.975000" />
+        </effect>
+        <path d="M 124.0507 115.27309C 75.144135 164.612, 19.315327 551.63385, 9.815361 619.181C 0.3153944 551.63385, -66.26222 171.99379, -115.16878 122.65488C -164.07533 73.315956, -585.6515 23.870228, -655.2768 10.095276C -585.6515 -3.679675, -156.9191 -71.694664, -108.01254 -121.033585C -59.105984 -170.37251, 3.49648 -487.84076, 12.996447 -555.38794C 22.496414 -487.84076, 70.15933 -164.90445, 119.06589 -115.56552C 167.97244 -66.2266, 485.78265 -13.774951, 555.40796 0.0C 485.78265 13.774951, 172.95724 65.934166, 124.0507 115.27309Z" />
+      </shape>
+      <shape id="202437375" label="Shape 1 Copy" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+        </transform>
+        <path d="M 87.60979 94.67082C 38.703228 144.00974, 9.499967 202.4528, 0.0 270.0C -9.499967 202.4528, -38.703228 144.00974, -87.60979 94.67082C -136.51634 45.3319, -195.78227 13.774951, -265.4076 0.0C -195.78227 -13.774951, -136.51634 -45.3319, -87.60979 -94.67082C -38.703228 -144.00975, -9.499967 -202.4528, 0.0 -270.0C 9.499967 -202.4528, 38.703228 -144.00975, 87.60979 -94.67082C 136.51634 -45.3319, 195.78227 -13.774951, 265.4076 0.0C 195.78227 13.774951, 136.51634 45.3319, 87.60979 94.67082Z" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="202437378" label="Group 1 Copy 2" startTime="2450" endTime="4015" fillType="intrinsic" outTime="1565" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.000000" v="-28.657166,935.500000,0.000000" />
+        <kf t="1.000000" v="1923.703369,570.000000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <pivot value="0.000000,73.451111" />
+      <scale value="0.311111,0.311111" />
+      <rotation>
+        <kf t="1.000000" v="39.512196" />
+        <kf t="0.000000" v="-40.609741" />
+      </rotation>
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1845" height="1080" exportWidth="1845" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1749" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437374" label="Shape 1" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+          <opacity>
+            <kf t="0.853059" v="1.000000" />
+            <kf t="0.995998" v="0.000000" />
+            <kf t="0.147513" v="1.000000" />
+            <kf t="0.004574" v="0.000000" />
+          </opacity>
+        </transform>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="0.975000" />
+        </effect>
+        <path d="M 124.0507 115.27309C 75.144135 164.612, 19.315327 551.63385, 9.815361 619.181C 0.3153944 551.63385, -66.26222 171.99379, -115.16878 122.65488C -164.07533 73.315956, -585.6515 23.870228, -655.2768 10.095276C -585.6515 -3.679675, -156.9191 -71.694664, -108.01254 -121.033585C -59.105984 -170.37251, 3.49648 -487.84076, 12.996447 -555.38794C 22.496414 -487.84076, 70.15933 -164.90445, 119.06589 -115.56552C 167.97244 -66.2266, 485.78265 -13.774951, 555.40796 0.0C 485.78265 13.774951, 172.95724 65.934166, 124.0507 115.27309Z" />
+      </shape>
+      <shape id="202437375" label="Shape 1 Copy" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+        </transform>
+        <path d="M 87.60979 94.67082C 38.703228 144.00974, 9.499967 202.4528, 0.0 270.0C -9.499967 202.4528, -38.703228 144.00974, -87.60979 94.67082C -136.51634 45.3319, -195.78227 13.774951, -265.4076 0.0C -195.78227 -13.774951, -136.51634 -45.3319, -87.60979 -94.67082C -38.703228 -144.00975, -9.499967 -202.4528, 0.0 -270.0C 9.499967 -202.4528, 38.703228 -144.00975, 87.60979 -94.67082C 136.51634 -45.3319, 195.78227 -13.774951, 265.4076 0.0C 195.78227 13.774951, 136.51634 45.3319, 87.60979 94.67082Z" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="202437381" label="Group 1 Copy 5" startTime="3233" endTime="4798" fillType="intrinsic" outTime="1565" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.000000" v="-28.657166,935.500000,0.000000" />
+        <kf t="1.000000" v="1923.703369,570.000000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <pivot value="0.000000,73.451111" />
+      <scale value="0.311111,0.311111" />
+      <rotation>
+        <kf t="1.000000" v="39.512196" />
+        <kf t="0.000000" v="-40.609741" />
+      </rotation>
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1845" height="1080" exportWidth="1845" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1749" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437374" label="Shape 1" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+          <opacity>
+            <kf t="0.853059" v="1.000000" />
+            <kf t="0.995998" v="0.000000" />
+            <kf t="0.147513" v="1.000000" />
+            <kf t="0.004574" v="0.000000" />
+          </opacity>
+        </transform>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="0.975000" />
+        </effect>
+        <path d="M 124.0507 115.27309C 75.144135 164.612, 19.315327 551.63385, 9.815361 619.181C 0.3153944 551.63385, -66.26222 171.99379, -115.16878 122.65488C -164.07533 73.315956, -585.6515 23.870228, -655.2768 10.095276C -585.6515 -3.679675, -156.9191 -71.694664, -108.01254 -121.033585C -59.105984 -170.37251, 3.49648 -487.84076, 12.996447 -555.38794C 22.496414 -487.84076, 70.15933 -164.90445, 119.06589 -115.56552C 167.97244 -66.2266, 485.78265 -13.774951, 555.40796 0.0C 485.78265 13.774951, 172.95724 65.934166, 124.0507 115.27309Z" />
+      </shape>
+      <shape id="202437375" label="Shape 1 Copy" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+        </transform>
+        <path d="M 87.60979 94.67082C 38.703228 144.00974, 9.499967 202.4528, 0.0 270.0C -9.499967 202.4528, -38.703228 144.00974, -87.60979 94.67082C -136.51634 45.3319, -195.78227 13.774951, -265.4076 0.0C -195.78227 -13.774951, -136.51634 -45.3319, -87.60979 -94.67082C -38.703228 -144.00975, -9.499967 -202.4528, 0.0 -270.0C 9.499967 -202.4528, 38.703228 -144.00975, 87.60979 -94.67082C 136.51634 -45.3319, 195.78227 -13.774951, 265.4076 0.0C 195.78227 13.774951, 136.51634 45.3319, 87.60979 94.67082Z" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="202437379" label="Group 1 Copy 3" startTime="2066" endTime="3631" fillType="intrinsic" outTime="1565" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.000000" v="197.842834,1171.000000,0.000000" />
+        <kf t="1.000000" v="2150.203613,805.500000,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <pivot value="0.000000,73.451111" />
+      <scale value="1.363145,1.363145" />
+      <rotation>
+        <kf t="1.000000" v="39.512196" />
+        <kf t="0.000000" v="-40.609741" />
+      </rotation>
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1845" height="1080" exportWidth="1845" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1749" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437374" label="Shape 1" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+          <opacity>
+            <kf t="0.853059" v="1.000000" />
+            <kf t="0.995998" v="0.000000" />
+            <kf t="0.147513" v="1.000000" />
+            <kf t="0.004574" v="0.000000" />
+          </opacity>
+        </transform>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="0.975000" />
+        </effect>
+        <path d="M 124.0507 115.27309C 75.144135 164.612, 19.315327 551.63385, 9.815361 619.181C 0.3153944 551.63385, -66.26222 171.99379, -115.16878 122.65488C -164.07533 73.315956, -585.6515 23.870228, -655.2768 10.095276C -585.6515 -3.679675, -156.9191 -71.694664, -108.01254 -121.033585C -59.105984 -170.37251, 3.49648 -487.84076, 12.996447 -555.38794C 22.496414 -487.84076, 70.15933 -164.90445, 119.06589 -115.56552C 167.97244 -66.2266, 485.78265 -13.774951, 555.40796 0.0C 485.78265 13.774951, 172.95724 65.934166, 124.0507 115.27309Z" />
+      </shape>
+      <shape id="202437375" label="Shape 1 Copy" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+        </transform>
+        <path d="M 87.60979 94.67082C 38.703228 144.00974, 9.499967 202.4528, 0.0 270.0C -9.499967 202.4528, -38.703228 144.00974, -87.60979 94.67082C -136.51634 45.3319, -195.78227 13.774951, -265.4076 0.0C -195.78227 -13.774951, -136.51634 -45.3319, -87.60979 -94.67082C -38.703228 -144.00975, -9.499967 -202.4528, 0.0 -270.0C 9.499967 -202.4528, 38.703228 -144.00975, 87.60979 -94.67082C 136.51634 -45.3319, 195.78227 -13.774951, 265.4076 0.0C 195.78227 13.774951, 136.51634 45.3319, 87.60979 94.67082Z" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="202437380" label="Group 1 Copy 4" startTime="3316" endTime="4881" fillType="intrinsic" outTime="1565" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.000000" v="-400.657166,298.000061,0.000000" />
+        <kf t="1.000000" v="1551.703613,-67.499939,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+      </location>
+      <pivot value="0.000000,73.451111" />
+      <scale value="1.363145,1.363145" />
+      <rotation>
+        <kf t="1.000000" v="39.512196" />
+        <kf t="0.000000" v="-40.609741" />
+      </rotation>
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1845" height="1080" exportWidth="1845" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1749" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437374" label="Shape 1" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+          <opacity>
+            <kf t="0.853059" v="1.000000" />
+            <kf t="0.995998" v="0.000000" />
+            <kf t="0.147513" v="1.000000" />
+            <kf t="0.004574" v="0.000000" />
+          </opacity>
+        </transform>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="0.975000" />
+        </effect>
+        <path d="M 124.0507 115.27309C 75.144135 164.612, 19.315327 551.63385, 9.815361 619.181C 0.3153944 551.63385, -66.26222 171.99379, -115.16878 122.65488C -164.07533 73.315956, -585.6515 23.870228, -655.2768 10.095276C -585.6515 -3.679675, -156.9191 -71.694664, -108.01254 -121.033585C -59.105984 -170.37251, 3.49648 -487.84076, 12.996447 -555.38794C 22.496414 -487.84076, 70.15933 -164.90445, 119.06589 -115.56552C 167.97244 -66.2266, 485.78265 -13.774951, 555.40796 0.0C 485.78265 13.774951, 172.95724 65.934166, 124.0507 115.27309Z" />
+      </shape>
+      <shape id="202437375" label="Shape 1 Copy" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location value="922.500000,540.000000,0.000000" />
+          <scale value="0.494444,0.494444" />
+        </transform>
+        <path d="M 87.60979 94.67082C 38.703228 144.00974, 9.499967 202.4528, 0.0 270.0C -9.499967 202.4528, -38.703228 144.00974, -87.60979 94.67082C -136.51634 45.3319, -195.78227 13.774951, -265.4076 0.0C -195.78227 -13.774951, -136.51634 -45.3319, -87.60979 -94.67082C -38.703228 -144.00975, -9.499967 -202.4528, 0.0 -270.0C 9.499967 -202.4528, 38.703228 -144.00975, 87.60979 -94.67082C 136.51634 -45.3319, 195.78227 -13.774951, 265.4076 0.0C 195.78227 13.774951, 136.51634 45.3319, 87.60979 94.67082Z" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="202437387" label="Group 3 Copy" startTime="0" endTime="5798" fillType="intrinsic" outTime="5798" mediaFillMode="fill">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <pivot value="5.337219,58.647034" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+      <property name="strength" type="float" value="0.245000" />
+    </effect>
+    <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="5798" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <embedScene id="202437365" label="Group 2" startTime="0" endTime="4915" fillType="intrinsic" outTime="4915" mediaFillMode="fill">
+        <transform>
+          <location>
+            <kf t="0.194914" v="132.069153,564.567017,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="132.069153,660.067017,0.000000" />
+            <kf t="0.812004" v="132.069153,564.567017,0.000000" />
+            <kf t="0.981689" v="132.069153,533.567017,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581485" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+          <property name="oldcolor" type="color" value="#ff17e1e1" />
+          <property name="newcolor" type="color" value="#ff108eea" />
+          <property name="threshold" type="float" value="0.250000" />
+          <property name="feather" type="float" value="0.250000" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="lockLuminance" type="bool" value="false" />
+        </effect>
+        <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437366" label="Group 2" startTime="166" endTime="5081" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="253.338623,565.201782,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="253.338623,660.701782,0.000000" />
+            <kf t="0.812004" v="253.338623,565.201782,0.000000" />
+            <kf t="0.981689" v="253.338623,534.201782,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="Z" type="string">E</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437367" label="Group 2" startTime="300" endTime="5215" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="371.616943,566.382202,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="371.616943,661.882202,0.000000" />
+            <kf t="0.812004" v="371.616943,566.382202,0.000000" />
+            <kf t="0.981689" v="371.616943,535.382202,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+          <property name="oldcolor" type="color" value="#ff17e1e1" />
+          <property name="newcolor" type="color" value="#ff108eea" />
+          <property name="threshold" type="float" value="0.250000" />
+          <property name="feather" type="float" value="0.250000" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="lockLuminance" type="bool" value="false" />
+        </effect>
+        <property name="Z" type="string">s</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437368" label="Group 2" startTime="433" endTime="5348" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="489.441711,565.801025,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="489.441711,661.301025,0.000000" />
+            <kf t="0.812004" v="489.441711,565.801025,0.000000" />
+            <kf t="0.981689" v="489.441711,534.801025,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="Z" type="string">t</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437373" label="Group 2 Copy" startTime="533" endTime="5448" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="607.496338,567.301025,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="607.496338,662.801025,0.000000" />
+            <kf t="0.812004" v="607.496338,567.301025,0.000000" />
+            <kf t="0.981689" v="607.496338,536.301025,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+          <property name="oldcolor" type="color" value="#ff17e1e1" />
+          <property name="newcolor" type="color" value="#ff108eea" />
+          <property name="threshold" type="float" value="0.250000" />
+          <property name="feather" type="float" value="0.250000" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="lockLuminance" type="bool" value="false" />
+        </effect>
+        <property name="Z" type="string">i</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437370" label="Group 2" startTime="650" endTime="5565" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="726.696167,567.301025,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="726.696167,662.801025,0.000000" />
+            <kf t="0.812004" v="726.696167,567.301025,0.000000" />
+            <kf t="0.981689" v="726.696167,536.301025,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="Z" type="string">r</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437371" label="Group 2" startTime="750" endTime="5665" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="845.645325,568.227051,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="845.645325,663.727051,0.000000" />
+            <kf t="0.812004" v="845.645325,568.227051,0.000000" />
+            <kf t="0.981689" v="845.645325,537.227051,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+          <property name="oldcolor" type="color" value="#ff17e1e1" />
+          <property name="newcolor" type="color" value="#ff108eea" />
+          <property name="threshold" type="float" value="0.250000" />
+          <property name="feather" type="float" value="0.250000" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="lockLuminance" type="bool" value="false" />
+        </effect>
+        <property name="Z" type="string">i</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437372" label="Group 2" startTime="883" endTime="5798" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="963.605225,568.227051,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="963.605225,663.727051,0.000000" />
+            <kf t="0.812004" v="963.605225,568.227051,0.000000" />
+            <kf t="0.981689" v="963.605225,537.227051,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="Z" type="string">a</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+    </scene>
+  </embedScene>
+  <embedScene id="202437388" label="Group 3 Copy 2" startTime="0" endTime="5798" fillType="intrinsic" outTime="5798" mediaFillMode="fill">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <pivot value="5.337219,58.647034" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="5798" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <embedScene id="202437365" label="Group 2" startTime="0" endTime="4915" fillType="intrinsic" outTime="4915" mediaFillMode="fill">
+        <transform>
+          <location>
+            <kf t="0.194914" v="132.069153,564.567017,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="132.069153,660.067017,0.000000" />
+            <kf t="0.812004" v="132.069153,564.567017,0.000000" />
+            <kf t="0.981689" v="132.069153,533.567017,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581485" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+          <property name="oldcolor" type="color" value="#ff17e1e1" />
+          <property name="newcolor" type="color" value="#ff108eea" />
+          <property name="threshold" type="float" value="0.250000" />
+          <property name="feather" type="float" value="0.250000" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="lockLuminance" type="bool" value="false" />
+        </effect>
+        <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437366" label="Group 2" startTime="166" endTime="5081" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="253.338623,565.201782,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="253.338623,660.701782,0.000000" />
+            <kf t="0.812004" v="253.338623,565.201782,0.000000" />
+            <kf t="0.981689" v="253.338623,534.201782,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="Z" type="string">E</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437367" label="Group 2" startTime="300" endTime="5215" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="371.616943,566.382202,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="371.616943,661.882202,0.000000" />
+            <kf t="0.812004" v="371.616943,566.382202,0.000000" />
+            <kf t="0.981689" v="371.616943,535.382202,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+          <property name="oldcolor" type="color" value="#ff17e1e1" />
+          <property name="newcolor" type="color" value="#ff108eea" />
+          <property name="threshold" type="float" value="0.250000" />
+          <property name="feather" type="float" value="0.250000" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="lockLuminance" type="bool" value="false" />
+        </effect>
+        <property name="Z" type="string">s</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437368" label="Group 2" startTime="433" endTime="5348" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="489.441711,565.801025,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="489.441711,661.301025,0.000000" />
+            <kf t="0.812004" v="489.441711,565.801025,0.000000" />
+            <kf t="0.981689" v="489.441711,534.801025,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="Z" type="string">t</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437373" label="Group 2 Copy" startTime="533" endTime="5448" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="607.496338,567.301025,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="607.496338,662.801025,0.000000" />
+            <kf t="0.812004" v="607.496338,567.301025,0.000000" />
+            <kf t="0.981689" v="607.496338,536.301025,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+          <property name="oldcolor" type="color" value="#ff17e1e1" />
+          <property name="newcolor" type="color" value="#ff108eea" />
+          <property name="threshold" type="float" value="0.250000" />
+          <property name="feather" type="float" value="0.250000" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="lockLuminance" type="bool" value="false" />
+        </effect>
+        <property name="Z" type="string">i</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437370" label="Group 2" startTime="650" endTime="5565" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="726.696167,567.301025,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="726.696167,662.801025,0.000000" />
+            <kf t="0.812004" v="726.696167,567.301025,0.000000" />
+            <kf t="0.981689" v="726.696167,536.301025,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="Z" type="string">r</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437371" label="Group 2" startTime="750" endTime="5665" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="845.645325,568.227051,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="845.645325,663.727051,0.000000" />
+            <kf t="0.812004" v="845.645325,568.227051,0.000000" />
+            <kf t="0.981689" v="845.645325,537.227051,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <effect id="com.alightcreative.replacecolor" locallyApplied="false">
+          <property name="oldcolor" type="color" value="#ff17e1e1" />
+          <property name="newcolor" type="color" value="#ff108eea" />
+          <property name="threshold" type="float" value="0.250000" />
+          <property name="feather" type="float" value="0.250000" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="lockLuminance" type="bool" value="false" />
+        </effect>
+        <property name="Z" type="string">i</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+      <embedScene id="202437372" label="Group 2" startTime="883" endTime="5798" fillType="intrinsic" mediaFillMode="fill" link="32a652a8-36bb-4b30-9f6e-793dda8d3211">
+        <transform>
+          <location>
+            <kf t="0.194710" v="963.605225,568.227051,0.000000" e="elastic 0.23931275 1.0 0.2776292 0.47791207" />
+            <kf t="0.001628" v="963.605225,663.727051,0.000000" />
+            <kf t="0.812004" v="963.605225,568.227051,0.000000" />
+            <kf t="0.981689" v="963.605225,537.227051,0.000000" e="reverse elastic 0.23812528 1.0 0.335639 1.0" />
+          </location>
+          <pivot value="-2.500000,0.000000" />
+          <scale>
+            <kf t="0.445778" v="1.000000,1.000000" />
+            <kf t="0.581282" v="1.000000,1.000000" e="cubicBezier 0.25137895 0.0 0.24750778 1.0" />
+            <kf t="0.516989" v="1.157459,1.157459" e="cubicBezier 0.7524922 0.0 0.71299684 1.0" />
+          </scale>
+          <opacity>
+            <kf t="0.099898" v="1.000000" />
+            <kf t="0.001628" v="0.000000" />
+            <kf t="0.876500" v="1.000000" />
+            <kf t="0.998576" v="0.000000" />
+          </opacity>
+        </transform>
+        <fillColor value="#ff000000" />
+        <property name="Z" type="string">a</property>
+        <scene title="Group 2" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2716" fps="60" modifiedTime="1782918935714" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="202437360" label="Rectangle 1" startTime="1700" endTime="2316" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+              <opacity>
+                <kf t="0.012987" v="1.000000" />
+                <kf t="0.987013" v="0.000000" />
+              </opacity>
+            </transform>
+            <fillColor value="#ffff4444" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="18.800001" />
+            </effect>
+            <property name="size" type="vec2" value="65.000000,181.000000" />
+          </shape>
+          <shape id="202437364" label="Rectangle 1 Copy" startTime="0" endTime="2715" fillType="color" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="537.500000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff17e1e1" />
+            <property name="size" type="vec2" value="57.000000,78.000000" />
+          </shape>
+          <embedScene id="202437363" label="Group 1" startTime="0" endTime="2716" fillType="intrinsic" outTime="2716" mediaFillMode="fill">
+            <transform>
+              <location value="540.000000,540.000000,0.000000" />
+            </transform>
+            <fillColor value="#ff000000" />
+            <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+              <property name="start" type="float" value="0.194000" />
+              <property name="end" type="float" value="0.812000" />
+              <property name="angle" type="float" value="90.000000" />
+              <property name="feather" type="float" value="16.800001" />
+            </effect>
+            <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+              <text id="202437286" startTime="0" endTime="1765" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="0.004533" v="540.000000,547.500000,0.000000" />
+                    <kf t="1.000000" v="540.000000,-8576.929688,0.000000" />
+                  </location>
+                  <opacity>
+                    <kf t="0.580737" v="1.000000" />
+                    <kf t="1.000000" v="0.000000" />
+                  </opacity>
+                </transform>
+                <effect id="com.alightcreative.effects.repeat.line" locallyApplied="false">
+                  <property name="count" type="float" value="60.000000" />
+                  <property name="position" type="vec2" value="0.000000,9999.000000" />
+                  <property name="angle" type="float" value="0.000000" />
+                  <property name="scale" type="float" value="1.000000" />
+                  <property name="alpha" type="float" value="1.000000" />
+                  <property name="fillColor" type="color" value="#ff2d1ef6" />
+                  <property name="blend" type="float" value="0.000000" />
+                  <property name="colorAltCopies" type="bool" value="false" />
+                  <property name="start" type="float" value="0.000000" />
+                  <property name="end" type="float" value="1.000000" />
+                  <property name="phase" type="float" value="0.000000" />
+                  <property name="easeIn" type="float" value="0.000000" />
+                  <property name="easeOut" type="float" value="0.000000" />
+                  <property name="overlap" type="float" value="0.000000" />
+                  <property name="shape" type="int" value="0" />
+                  <property name="invert" type="bool" value="false" />
+                  <property name="randomOrder" type="bool" value="false" />
+                  <property name="seed" type="float" value="0.000000" />
+                </effect>
+                <content>Z</content>
+              </text>
+              <text id="202437362" label="Z Copy" startTime="1150" endTime="2015" fillType="color" mediaFillMode="fill" size="64.000000" font="imported?name=MinecraftTen-VGORe.ttf" wrapWidth="1029" align="center">
+                <transform>
+                  <location>
+                    <kf t="-1.320231" v="538.499939,10581.006836,0.000000" />
+                    <kf t="0.009248" v="538.499939,1456.569824,0.000000" />
+                    <kf t="1.000000" v="538.499939,547.999146,0.000000" e="elastic 0.24406263 1.0 0.3066341 0.70995116" />
+                  </location>
+                </transform>
+                <content>Z</content>
+              </text>
+              <shape id="202437361" label="Rectangle 1 Copy" startTime="0" endTime="2015" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+                <transform>
+                  <location value="540.000000,540.000000,0.000000" />
+                </transform>
+                <fillColor value="#ffc23c7f" />
+                <property name="size" type="vec2" value="55.000000,141.000000" />
+              </shape>
+            </scene>
+          </embedScene>
+        </scene>
+      </embedScene>
+    </scene>
+  </embedScene>
+  <embedScene id="202437376" label="Group 1" startTime="1366" endTime="3115" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location value="525.686462,540.000000,0.000000" />
+      <pivot value="0.000000,73.451111" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1845" height="1080" exportWidth="1845" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1749" fps="60" modifiedTime="0" amver="1028425" ffver="106" am="com.alightcreative.motion/5.0.273.1028425" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="202437374" label="Shape 1" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location>
+            <kf t="0.000000" v="209.285065,661.000000,0.000000" />
+            <kf t="0.995998" v="1626.785034,511.999969,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+          </location>
+          <scale value="0.494444,0.494444" />
+          <rotation>
+            <kf t="0.004574" v="-131.707321" />
+            <kf t="0.995998" v="51.585365" />
+          </rotation>
+          <opacity>
+            <kf t="0.853059" v="1.000000" />
+            <kf t="0.995998" v="0.000000" />
+            <kf t="0.147513" v="1.000000" />
+            <kf t="0.004574" v="0.000000" />
+          </opacity>
+        </transform>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="0.975000" />
+        </effect>
+        <path d="M 124.0507 115.27309C 75.144135 164.612, 19.315327 551.63385, 9.815361 619.181C 0.3153944 551.63385, -66.26222 171.99379, -115.16878 122.65488C -164.07533 73.315956, -585.6515 23.870228, -655.2768 10.095276C -585.6515 -3.679675, -156.9191 -71.694664, -108.01254 -121.033585C -59.105984 -170.37251, 3.49648 -487.84076, 12.996447 -555.38794C 22.496414 -487.84076, 70.15933 -164.90445, 119.06589 -115.56552C 167.97244 -66.2266, 485.78265 -13.774951, 555.40796 0.0C 485.78265 13.774951, 172.95724 65.934166, 124.0507 115.27309Z" />
+      </shape>
+      <shape id="202437375" label="Shape 1 Copy" startTime="0" endTime="1749" fillType="color" mediaFillMode="fill">
+        <transform>
+          <location>
+            <kf t="0.000000" v="209.285065,661.000000,0.000000" />
+            <kf t="0.995998" v="1626.785034,511.999969,0.000000" e="cubicBezier 0.42 0.0 0.58 1.0" />
+          </location>
+          <scale value="0.494444,0.494444" />
+          <rotation>
+            <kf t="0.004574" v="-131.707321" />
+            <kf t="0.995998" v="51.585365" />
+          </rotation>
+        </transform>
+        <path d="M 87.60979 94.67082C 38.703228 144.00974, 9.499967 202.4528, 0.0 270.0C -9.499967 202.4528, -38.703228 144.00974, -87.60979 94.67082C -136.51634 45.3319, -195.78227 13.774951, -265.4076 0.0C -195.78227 -13.774951, -136.51634 -45.3319, -87.60979 -94.67082C -38.703228 -144.00975, -9.499967 -202.4528, 0.0 -270.0C 9.499967 -202.4528, 38.703228 -144.00975, 87.60979 -94.67082C 136.51634 -45.3319, 195.78227 -13.774951, 265.4076 0.0C 195.78227 13.774951, 136.51634 45.3319, 87.60979 94.67082Z" />
+      </shape>
+    </scene>
+  </embedScene>
+  <camera id="202437385" label="Camera 1" startTime="0" endTime="5832" mediaFillMode="fill" type="perspective">
+    <transform>
+      <location value="540.000000,540.000000,-935.307434" />
+    </transform>
+    <effect id="com.alightcreative.effects.shake2" locallyApplied="false">
+      <property name="mag" type="float" value="24.000000" />
+      <property name="freq" type="float" value="0.930000" />
+      <property name="evolution" type="float" value="0.000000" />
+      <property name="seed" type="float" value="0.000000" />
+      <property name="angle" type="float" value="45.000000" />
+      <property name="slack" type="float" value="0.250000" />
+      <property name="zshake" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.swing2" locallyApplied="false">
+      <property name="freq" type="float" value="0.670000" />
+      <property name="a1" type="float" value="-2.000000" />
+      <property name="a2" type="float" value="1.400000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="type" type="int" value="0" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="false">
+      <property name="tune" type="float" value="1.000000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <fov value="60.000000" />
+    <focus-blur enabled="false">
+      <strength value="0.500000" />
+      <depth-of-field value="93.530746" />
+      <distance value="935.307434" />
+    </focus-blur>
+    <fog enabled="false">
+      <near-z value="935.307434" />
+      <far-z value="1870.614868" />
+    </fog>
+  </camera>
+</scene>
